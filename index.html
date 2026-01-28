@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sztuka jako Inwestycja</title>
+    <style>
+        :root {
+            --font-family-display: Arial, sans-serif;
+            --font-weight-display: 600;
+            --font-family-content: Arial, sans-serif;
+            --font-weight-content: 400;
+            --font-size-content: 16px;
+            --line-height-content: 1.4;
+        }
+
+        body.theme-dark {
+            --color-bg-base: #0f172a;
+            --color-bg-elevated: #020617;
+            --color-bg-surface: #1e293b;
+            --color-bg-muted: #334155;
+            --color-text-primary: #f1f5f9;
+            --color-text-secondary: #cbd5e1;
+            --color-text-muted: #94a3b8;
+            --color-text-accent: #38bdf8;
+            --color-primary: #38bdf8;
+            --color-primary-foreground: #0f172a;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: var(--font-family-content);
+            font-weight: var(--font-weight-content);
+            font-size: var(--font-size-content);
+            line-height: var(--line-height-content);
+            overflow-x: hidden;
+        }
+
+        .slide {
+            width: 960px;
+            height: 540px;
+            margin: 0 auto 20px;
+            display: flex;
+            flex-shrink: 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .row { flex-direction: row; }
+        .col { flex-direction: column; }
+        .center {
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+        .space-between { justify-content: space-between; }
+        .items-center { align-items: center; }
+        .items-start { align-items: flex-start; }
+        .fill-width { flex: 1; }
+        .fill-height { flex: 1; display: flex; flex-direction: column; }
+
+        .gap-sm { gap: 0.5rem; }
+        .gap-md { gap: 1rem; }
+        .gap-lg { gap: 1.5rem; }
+        .gap-xl { gap: 2rem; }
+
+        .p-4 { padding: 1rem; }
+        .p-6 { padding: 1.5rem; }
+        .p-8 { padding: 2rem; }
+        .p-12 { padding: 3rem; }
+        .p-16 { padding: 4rem; }
+
+        .mb-2 { margin-bottom: 0.5rem; }
+        .mb-4 { margin-bottom: 1rem; }
+        .mb-6 { margin-bottom: 1.5rem; }
+        .mb-8 { margin-bottom: 2rem; }
+
+        .mt-2 { margin-top: 0.5rem; }
+        .mt-4 { margin-top: 1rem; }
+        .mt-6 { margin-top: 1.5rem; }
+        .mt-8 { margin-top: 2rem; }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: var(--font-family-display);
+            font-weight: var(--font-weight-display);
+            line-height: 1.2;
+            margin: 0;
+        }
+
+        h1 { font-size: 3rem; }
+        h2 { font-size: 2.25rem; }
+        h3 { font-size: 1.75rem; }
+        h4 { font-size: 1.5rem; }
+
+        .text-6xl { font-size: 3.75rem; }
+        .text-4xl { font-size: 2.25rem; }
+        .text-3xl { font-size: 1.875rem; }
+        .text-2xl { font-size: 1.5rem; }
+        .text-xl { font-size: 1.25rem; }
+        .text-lg { font-size: 1.125rem; }
+        .text-base { font-size: 1rem; }
+        .text-sm { font-size: 0.875rem; }
+        .text-xs { font-size: 0.75rem; }
+
+        .font-bold { font-weight: 700; }
+        .font-semibold { font-weight: 600; }
+
+        .text-center { text-align: center; }
+        .text-left { text-align: left; }
+
+        ul, ol {
+            margin-left: 2rem;
+            line-height: 1.8;
+        }
+
+        ul li { list-style: disc; }
+        li { margin-bottom: 0.75rem; }
+
+        .card-rect {
+            padding: 2rem;
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+        }
+    </style>
+</head>
+<body class="theme-dark">
+    <section class="slide p-16 col" style="background-color: #020617; color: #f1f5f9;">
+        <h1 class="text-6xl mb-4" style="color: #38bdf8;">Dzieła Sztuki</h1>
+        <p class="text-2xl mb-8" style="color: #cbd5e1;">jako forma inwestycji</p>
+        
+        <div class="fill-height col gap-lg">
+            <div>
+                <h3 class="mb-4" style="color: #38bdf8;">Co to dzieła sztuki?</h3>
+                <p class="text-lg" style="color: #cbd5e1;">Unikalne lub limitowane przedmioty artystyczne tworzone przez artystów, posiadające wartość kulturalną, estetyczną i finansową</p>
+            </div>
+            
+            <div>
+                <h3 class="mb-4" style="color: #38bdf8;">Przykłady:</h3>
+                <ul class="text-lg" style="color: #cbd5e1;">
+                    <li>Obrazy olejne (Picasso, Klimt, Van Gogh)</li>
+                    <li>Rzeźby i figury</li>
+                    <li>Fotografia artystyczna</li>
+                    <li>Instalacje współczesne</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="slide p-16 col" style="background-color: #0f172a; color: #f1f5f9;">
+        <h2 class="mb-8" style="color: #38bdf8;">Rozmiar Rynku Sztuki 2025-2026</h2>
+        
+        <div class="fill-height row gap-lg">
+            <div class="fill-width" style="background-color: #1e293b; color: #f1f5f9; padding: 2rem; box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);">
+                <h4 style="color: #38bdf8; margin-bottom: 1rem;">Wartość Globalna</h4>
+                <p class="text-2xl font-bold" style="color: #38bdf8;">$586 mld</p>
+                <p class="text-sm mt-2" style="color: #cbd5e1;">w 2025 roku</p>
+            </div>
+            
+            <div class="fill-width" style="background-color: #1e293b; color: #f1f5f9; padding: 2rem; box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);">
+                <h4 style="color: #38bdf8; margin-bottom: 1rem;">Prognoza na 2033</h4>
+                <p class="text-2xl font-bold" style="color: #38bdf8;">$945 mld</p>
+                <p class="text-sm mt-2" style="color: #cbd5e1;">wzrost: 6,15% rocznie</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="slide p-16 col" style="background-color: #0f172a; color: #f1f5f9;">
+        <h2 class="mb-6" style="color: #38bdf8;">Korzyści Inwestycji w Sztukę</h2>
+        
+        <ul class="text-lg" style="color: #cbd5e1;">
+            <li><span style="color: #38bdf8;">Aprecjacja wartości</span> – dzieła sztuki rosną w wartości długoterminowo</li>
+            <li><span style="color: #38bdf8;">Dywersyfikacja portfela</span> – alternatywa do tradycyjnych inwestycji</li>
+            <li><span style="color: #38bdf8;">Ochrona przed inflacją</span> – wartość rzeczywista nie maleje</li>
+            <li><span style="color: #38bdf8;">Zadowolenie emocjonalne</span> – piękno i przyjemność z posiadania</li>
+        </ul>
+    </section>
+
+    <section class="slide p-16 col" style="background-color: #0f172a; color: #f1f5f9;">
+        <h2 class="mb-6" style="color: #38bdf8;">Ryzyka i Wyzwania</h2>
+        
+        <ul class="text-lg" style="color: #cbd5e1;">
+            <li><span style="color: #38bdf8;">Brak płynności</span> – trudne szybkie sprzedanie dzieła</li>
+            <li><span style="color: #38bdf8;">Koszty pielęgnacji</span> – ubezpieczenie, konserwacja, przechowywanie</li>
+            <li><span style="color: #38bdf8;">Zmienność cen</span> – wartość zależy od trendów i mody</li>
+            <li><span style="color: #38bdf8;">Autentyczność</span> – ryzyko fałszerstw i oszustw</li>
+        </ul>
+    </section>
+
+    <section class="slide p-16 col" style="background-color: #0f172a; color: #f1f5f9;">
+        <h2 class="mb-6" style="color: #38bdf8;">Główne Trendy 2025</h2>
+        
+        <ul class="text-lg" style="color: #cbd5e1;">
+            <li><span style="color: #38bdf8;">Cyfryzacja rynku</span> – wzrost sprzedaży online i platform</li>
+            <li><span style="color: #38bdf8;">Tokenizacja sztuki</span> – blockchain i fraktale własności</li>
+            <li><span style="color: #38bdf8;">Sztuka młodych artystów</span> – zainteresowanie pokolenia Z</li>
+            <li><span style="color: #38bdf8;">Sztuka z przeznaczeniem społecznym</span> – impact investing</li>
+        </ul>
+    </section>
+
+    <section class="slide p-16 col" style="background-color: #0f172a; color: #f1f5f9;">
+        <h2 class="mb-6" style="color: #38bdf8;">Jak Rozpocząć?</h2>
+        
+        <ul class="text-lg" style="color: #cbd5e1;">
+            <li>Edukuj się – czytaj o sztuce i rynku</li>
+            <li>Odwiedzaj galerie i wystawy</li>
+            <li>Zacznij od prac przystępnych cenowo</li>
+            <li>Konsultuj się z ekspertami (kuratorem, aukcjonerem)</li>
+            <li>Sprawdzaj proweniencję – historię dzieła</li>
+            <li>Inwestuj w sztukę, która Ci się podoba</li>
+        </ul>
+    </section>
+
+    <section class="slide p-16 col" style="background-color: #0f172a; color: #f1f5f9;">
+        <h2 class="mb-8" style="color: #38bdf8;">Top Artyści na Rynku Aukcji</h2>
+        
+        <div class="fill-height row gap-lg">
+            <div class="fill-width" style="background-color: #1e293b; color: #f1f5f9; padding: 1.5rem; box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);">
+                <h4 style="color: #38bdf8;">Pablo Picasso</h4>
+                <p style="color: #cbd5e1; font-size: 0.95rem;">+23,8% wzrost wartości w 2025</p>
+            </div>
+            
+            <div class="fill-width" style="background-color: #1e293b; color: #f1f5f9; padding: 1.5rem; box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);">
+                <h4 style="color: #38bdf8;">Mark Rothko</h4>
+                <p style="color: #cbd5e1; font-size: 0.95rem;">+122,2% wzrost wartości w 2025</p>
+            </div>
+            
+            <div class="fill-width" style="background-color: #1e293b; color: #f1f5f9; padding: 1.5rem; box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);">
+                <h4 style="color: #38bdf8;">Alexander Calder</h4>
+                <p style="color: #cbd5e1; font-size: 0.95rem;">+108,9% wzrost wartości w 2025</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="slide p-16 col center" style="background-color: #020617; color: #f1f5f9;">
+        <h2 class="text-5xl mb-6" style="color: #38bdf8;">Sztuka to inwestycja</h2>
+        <p class="text-xl" style="color: #cbd5e1;">przyszłości, która łączy zyski</p>
+        <p class="text-xl" style="color: #cbd5e1;">finansowe z przyjemnością estetyczną</p>
+        <p class="text-sm mt-8" style="color: #94a3b8;">Wrocław, 2026</p>
+    </section>
+
+</body>
+</html>
